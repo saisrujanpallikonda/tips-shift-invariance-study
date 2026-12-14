@@ -1,0 +1,7 @@
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+matplotlib
+tqdm
+scipy        # only needed for the optional Flowers-102 dataset

@@ -1,0 +1,73 @@
+mode,shift,accuracy,agreement,run,method,arch,dataset,seed
+standard,0,89.74,100.0,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,1,88.95,91.45,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,2,85.6,87.21,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,3,81.15,82.59,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,4,76.16,78.22,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,5,72.26,73.49,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,6,66.4,67.15,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,7,62.2,63.46,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,8,55.73,57.05,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,0,89.74,100.0,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,1,89.03,91.61,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,2,87.16,88.53,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,3,84.71,86.17,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,4,81.86,84.2,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,5,77.53,78.34,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,6,72.8,73.39,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,7,67.65,68.84,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+circular,8,62.69,64.39,cifar10_resnet18_maxpool_s0,MaxPool,resnet18,cifar10,0
+standard,0,92.71,100.0,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,1,91.85,95.77,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,2,89.84,92.71,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,3,86.29,88.76,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,4,82.69,84.61,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,5,78.76,80.16,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,6,73.89,75.24,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,7,68.33,69.41,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,8,62.48,63.48,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,0,92.71,100.0,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,1,92.03,95.67,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,2,91.08,93.92,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,3,89.4,91.7,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,4,87.04,89.23,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,5,83.18,84.85,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,6,78.94,80.43,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,7,73.84,74.84,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+circular,8,67.41,68.45,cifar10_resnet18_blurpool_lpf5_s0,BlurPool (LPF-5),resnet18,cifar10,0
+standard,0,91.78,100.0,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,1,90.67,93.07,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,2,89.03,91.22,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,3,85.61,87.74,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,4,81.68,83.89,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,5,77.48,79.18,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,6,72.91,74.48,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,7,67.99,69.11,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,8,60.48,61.28,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,0,91.78,100.0,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,1,90.91,93.32,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,2,89.98,92.26,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,3,87.81,89.89,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,4,86.06,87.78,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,5,82.32,83.67,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,6,77.89,79.07,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,7,73.51,74.69,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+circular,8,67.1,68.17,cifar10_resnet18_aps_s0,APS,resnet18,cifar10,0
+standard,0,91.12,100.0,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,1,89.92,93.23,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,2,88.2,90.25,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,3,83.81,85.18,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,4,79.25,81.62,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,5,73.83,74.7,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,6,68.98,69.92,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,7,62.79,63.69,tips_fanout_s0,TIPS,resnet18,cifar10,0
+standard,8,55.78,57.04,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,0,91.12,100.0,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,1,89.98,92.97,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,2,88.74,90.88,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,3,86.52,87.95,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,4,83.7,86.31,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,5,79.46,80.75,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,6,75.49,76.52,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,7,68.77,69.56,tips_fanout_s0,TIPS,resnet18,cifar10,0
+circular,8,61.6,62.57,tips_fanout_s0,TIPS,resnet18,cifar10,0

@@ -1,0 +1,15 @@
+
+== runs/aps_circ_s1  (APS (circular) s1, max shift 4px)
+
+== runs/aps_circ_s2  (APS (circular) s2, max shift 4px)
+
+== runs/tips_paper_circ_s1  (TIPS paper design (circular) s1, max shift 4px)
+
+== runs/tips_paper_circ_s2  (TIPS paper design (circular) s2, max shift 4px)
+
+| Method | Acc | Std Consistency | Std Fidelity | Circ Consistency | Circ Fidelity |
+|---|---|---|---|---|---|
+| APS (circular) s1 (aps_circ_s1) | 92.10 | 91.74±0.12 | 86.19±0.10 | 97.16±0.13 | 90.67±0.11 |
+| APS (circular) s2 (aps_circ_s2) | 91.89 | 92.04±0.24 | 86.27±0.19 | 97.13±0.11 | 90.65±0.11 |
+| TIPS paper design (circular) s1 (tips_paper_circ_s1) | 91.21 | 87.81±0.33 | 81.84±0.25 | 92.57±0.13 | 86.52±0.11 |
+| TIPS paper design (circular) s2 (tips_paper_circ_s2) | 90.96 | 87.95±0.10 | 81.79±0.07 | 92.80±0.17 | 86.59±0.23 |

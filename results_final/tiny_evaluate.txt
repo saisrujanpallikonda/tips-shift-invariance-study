@@ -1,0 +1,12 @@
+
+== runs/tiny_resnet18_maxpool_circ_s0  (MaxPool (Tiny-ImageNet), max shift 8px)
+
+== runs/tiny_resnet18_aps_circ_s0  (APS (Tiny-ImageNet), max shift 8px)
+
+== runs/tiny_resnet18_tips_circ_s0  (TIPS (Tiny-ImageNet), max shift 8px)
+
+| Method | Acc | Std Consistency | Std Fidelity | Circ Consistency | Circ Fidelity |
+|---|---|---|---|---|---|
+| MaxPool (Tiny-ImageNet) (tiny_resnet18_maxpool_circ_s0) | 42.38 | 37.32±0.39 | 23.28±0.22 | 42.44±0.39 | 26.92±0.23 |
+| APS (Tiny-ImageNet) (tiny_resnet18_aps_circ_s0) | 41.05 | 42.80±0.38 | 24.41±0.05 | 66.34±0.27 | 35.29±0.15 |
+| TIPS (Tiny-ImageNet) (tiny_resnet18_tips_circ_s0) | 44.60 | 40.97±0.42 | 24.74±0.35 | 50.26±0.37 | 30.77±0.20 |

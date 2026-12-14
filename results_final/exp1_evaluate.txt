@@ -1,0 +1,21 @@
+
+== runs/cifar10_resnet18_maxpool_circularpad_s0  (MaxPool (circular), max shift 4px)
+
+== runs/cifar10_resnet18_blurpool_lpf5_circularpad_s0  (BlurPool LPF-5 (circular), max shift 4px)
+
+== runs/cifar10_resnet18_aps_lpf5_circularpad_s0  (APS LPF-5 (circular), max shift 4px)
+
+== runs/cifar10_resnet18_tips_lpf5_circularpad_s0  (TIPS LPF-5 (circular), max shift 4px)
+
+== runs/tips_paper_noclip_nowd_nofm_circ_s0  (TIPS no wd/clip/FM, max shift 4px)
+
+== runs/tips_paper_noclip_nowd_nofm_noundo_circ_s0  (TIPS no wd/clip/FM/undo, max shift 4px)
+
+| Method | Acc | Std Consistency | Std Fidelity | Circ Consistency | Circ Fidelity |
+|---|---|---|---|---|---|
+| MaxPool (circular) (cifar10_resnet18_maxpool_circularpad_s0) | 89.57 | 85.34±0.21 | 79.04±0.32 | 89.13±0.21 | 82.74±0.25 |
+| BlurPool LPF-5 (circular) (cifar10_resnet18_blurpool_lpf5_circularpad_s0) | 92.83 | 90.10±0.09 | 84.21±0.10 | 92.49±0.31 | 86.65±0.15 |
+| APS LPF-5 (circular) (cifar10_resnet18_aps_lpf5_circularpad_s0) | 92.08 | 90.64±0.18 | 84.75±0.18 | 93.72±0.13 | 87.56±0.06 |
+| TIPS LPF-5 (circular) (cifar10_resnet18_tips_lpf5_circularpad_s0) | 92.10 | 88.80±0.38 | 82.99±0.28 | 93.27±0.23 | 86.78±0.20 |
+| TIPS no wd/clip/FM (tips_paper_noclip_nowd_nofm_circ_s0) | 90.65 | 87.65±0.08 | 81.73±0.06 | 91.74±0.24 | 85.10±0.19 |
+| TIPS no wd/clip/FM/undo (tips_paper_noclip_nowd_nofm_noundo_circ_s0) | 91.28 | 88.08±0.19 | 82.42±0.29 | 91.80±0.14 | 85.37±0.12 |

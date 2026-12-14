@@ -1,0 +1,4 @@
+run,method,msb,rel_magnitude
+tiny_resnet18_maxpool_circ_s0,MaxPool (Tiny-ImageNet),100.0,1.0
+tiny_resnet18_aps_circ_s0,APS (Tiny-ImageNet),49.01508298694578,0.4293447014659439
+tiny_resnet18_tips_circ_s0,TIPS (Tiny-ImageNet),30.134735759506878,0.4173754514264175

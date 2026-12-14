@@ -1,0 +1,2 @@
+run,method,tau_norm,tau_max,frac_max_over_half
+tiny_resnet18_tips_circ_s0,TIPS (Tiny-ImageNet),0.5001858009232415,0.2535569369792938,0.0005537668863932291

@@ -1,0 +1,5 @@
+run,method,msb,rel_magnitude
+cifar10_resnet18_aps_circularpad_s0,APS (circular),47.66808918544224,0.4149647891075896
+tips_circular_quadrant_s0,TIPS paper design (circular),23.240611666724796,0.3984171772266554
+tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,37.63407026018415,0.39177260431153144
+tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,23.963625771658762,0.41601749235621344

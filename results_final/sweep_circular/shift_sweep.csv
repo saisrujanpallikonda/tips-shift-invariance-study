@@ -1,0 +1,73 @@
+mode,shift,accuracy,agreement,run,method,arch,dataset,seed
+standard,0,91.83,100.0,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,1,91.03,93.62,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,2,90.24,92.84,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,3,89.09,91.11,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,4,87.28,89.21,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,5,84.62,86.1,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,6,81.21,82.45,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,7,77.75,78.87,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,8,74.33,75.1,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,0,91.83,100.0,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,1,91.91,96.52,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,2,91.72,97.03,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,3,92.05,96.2,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,4,91.88,99.41,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,5,92.01,96.37,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,6,91.66,97.09,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,7,91.98,96.32,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+circular,8,91.83,100.0,cifar10_resnet18_aps_circularpad_s0,APS (circular),resnet18,cifar10,0
+standard,0,91.05,100.0,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,1,89.57,92.14,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,2,87.85,90.16,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,3,85.93,87.54,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,4,82.32,84.72,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,5,77.76,79.12,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,6,73.6,74.79,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,7,70.68,71.87,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,8,69.09,70.7,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,0,91.05,100.0,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,1,90.0,92.77,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,2,88.71,91.54,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,3,88.22,90.97,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,4,89.15,92.97,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,5,88.25,90.62,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,6,88.99,91.73,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,7,89.69,92.74,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+circular,8,90.59,97.57,tips_circular_quadrant_s0,TIPS paper design (circular),resnet18,cifar10,0
+standard,0,90.6,100.0,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,1,88.93,91.32,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,2,87.32,89.33,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,3,85.16,86.31,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,4,80.34,82.0,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,5,75.06,76.01,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,6,68.67,69.56,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,7,67.12,67.87,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,8,62.46,63.74,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,0,90.6,100.0,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,1,89.15,91.44,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,2,88.25,90.43,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,3,87.42,88.87,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,4,87.67,90.92,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,5,87.57,89.55,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,6,88.35,90.95,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,7,88.78,91.25,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+circular,8,89.98,95.84,tips_paper_noclip_nowd_circ_s0,TIPS no wd/clip,resnet18,cifar10,0
+standard,0,90.54,100.0,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,1,88.96,91.53,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,2,87.1,88.61,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,3,84.5,85.74,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,4,77.15,78.47,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,5,74.29,74.49,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,6,69.49,69.98,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,7,66.11,66.8,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+standard,8,61.38,62.4,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,0,90.54,100.0,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,1,88.97,91.38,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,2,87.7,89.51,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,3,86.14,87.49,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,4,85.38,87.52,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,5,87.24,88.46,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,6,88.29,90.01,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,7,88.45,90.34,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0
+circular,8,88.33,91.39,tips_paper_noclip_nowd_noundo_circ_s0,TIPS no wd/clip/undo,resnet18,cifar10,0

@@ -1,0 +1,57 @@
+method,run,test,accuracy,unchanged
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,clean,89.57,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,FGSM eps=1/255,36.43,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,FGSM eps=2/255,16.61,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,FGSM eps=4/255,7.18,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,FGSM eps=8/255,3.98,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,PGD-10 eps=2/255,1.27,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,patch 4x4,88.44,95.24
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,patch 8x8,84.27,88.69
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,patch 12x12,77.33,80.46
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,noise sigma=0.04,76.3,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,noise sigma=0.08,48.18,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,blur sigma=1,41.28,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,contrast x0.5,83.7,
+MaxPool (circular),cifar10_resnet18_maxpool_circularpad_s0,brightness +0.2,86.64,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,clean,92.83,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,FGSM eps=1/255,50.58,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,FGSM eps=2/255,27.28,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,FGSM eps=4/255,12.83,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,FGSM eps=8/255,7.81,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,PGD-10 eps=2/255,4.57,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,patch 4x4,91.41,96.21
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,patch 8x8,87.77,90.88
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,patch 12x12,79.41,82.24
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,noise sigma=0.04,80.57,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,noise sigma=0.08,47.35,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,blur sigma=1,31.06,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,contrast x0.5,88.38,
+BlurPool LPF-5 (circular),cifar10_resnet18_blurpool_lpf5_circularpad_s0,brightness +0.2,90.73,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,clean,91.84,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,FGSM eps=1/255,51.53,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,FGSM eps=2/255,30.03,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,FGSM eps=4/255,16.8,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,FGSM eps=8/255,10.12,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,PGD-10 eps=2/255,4.28,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,patch 4x4,90.74,95.63
+APS (circular),cifar10_resnet18_aps_circularpad_s0,patch 8x8,86.66,89.63
+APS (circular),cifar10_resnet18_aps_circularpad_s0,patch 12x12,79.07,81.41
+APS (circular),cifar10_resnet18_aps_circularpad_s0,noise sigma=0.04,76.25,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,noise sigma=0.08,42.4,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,blur sigma=1,42.2,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,contrast x0.5,86.37,
+APS (circular),cifar10_resnet18_aps_circularpad_s0,brightness +0.2,89.29,
+TIPS paper design (circular),tips_circular_quadrant_s0,clean,91.05,
+TIPS paper design (circular),tips_circular_quadrant_s0,FGSM eps=1/255,46.02,
+TIPS paper design (circular),tips_circular_quadrant_s0,FGSM eps=2/255,22.51,
+TIPS paper design (circular),tips_circular_quadrant_s0,FGSM eps=4/255,9.99,
+TIPS paper design (circular),tips_circular_quadrant_s0,FGSM eps=8/255,5.26,
+TIPS paper design (circular),tips_circular_quadrant_s0,PGD-10 eps=2/255,3.23,
+TIPS paper design (circular),tips_circular_quadrant_s0,patch 4x4,90.12,96.03
+TIPS paper design (circular),tips_circular_quadrant_s0,patch 8x8,86.4,90.43
+TIPS paper design (circular),tips_circular_quadrant_s0,patch 12x12,78.67,81.35
+TIPS paper design (circular),tips_circular_quadrant_s0,noise sigma=0.04,77.25,
+TIPS paper design (circular),tips_circular_quadrant_s0,noise sigma=0.08,48.46,
+TIPS paper design (circular),tips_circular_quadrant_s0,blur sigma=1,41.18,
+TIPS paper design (circular),tips_circular_quadrant_s0,contrast x0.5,85.39,
+TIPS paper design (circular),tips_circular_quadrant_s0,brightness +0.2,88.39,

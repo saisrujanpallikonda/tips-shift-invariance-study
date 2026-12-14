@@ -1,0 +1,7 @@
+run,method,msb,rel_magnitude
+cifar10_resnet18_maxpool_circularpad_s0,MaxPool (circular),100.0,1.0
+cifar10_resnet18_blurpool_lpf5_circularpad_s0,BlurPool LPF-5 (circular),2.244213649204799,0.43573238951066573
+cifar10_resnet18_aps_lpf5_circularpad_s0,APS LPF-5 (circular),2.0459883553641185,0.4379263882092721
+cifar10_resnet18_tips_lpf5_circularpad_s0,TIPS LPF-5 (circular),2.459097362699963,0.45860595849225133
+tips_paper_noclip_nowd_nofm_circ_s0,TIPS no wd/clip/FM,33.633045923142205,0.3756576459212445
+tips_paper_noclip_nowd_nofm_noundo_circ_s0,TIPS no wd/clip/FM/undo,20.300777980259486,0.3860045408601104
